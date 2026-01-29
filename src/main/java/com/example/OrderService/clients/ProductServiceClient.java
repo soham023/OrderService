@@ -15,8 +15,10 @@ public class ProductServiceClient {
     private final RestClient restClient;
     public ProductServiceClient(RestClient.Builder builder) {
         this.restClient = builder
-                .baseUrl("http://localhost:3000")
+//                .baseUrl("http://localhost:3000")
+                .baseUrl("https://ECOM")
                 .build();
+
     }
 
 //    public ProductServiceClient(RestTemplateBuilder restTemplateBuilder){
